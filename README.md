@@ -22,12 +22,18 @@
 ### 🛠️ Ngôn ngữ & Công nghệ sử dụng (Tech Stack)
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" />
-  </a>
+  <img src="https://githubusercontent.com" alt="C++" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="HTML5" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="CSS3" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="JavaScript" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="TypeScript" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Kotlin" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Android" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Git" width="40" height="40" />
 </p>
 
-* **Web & Game:** HTML5, CSS3, JavaScript, TypeScript
+* **Core & Game Logic:** C++
+* **Web & Frontend:** HTML5, CSS3, JavaScript, TypeScript
 * **Mobile:** Kotlin, Android
 * **Tools:** Git, GitHub
 
