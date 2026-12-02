@@ -6,8 +6,7 @@
 
 ♟️ Tác giả của **[Verdant Gambit](https://netlify.app)** — Tựa game cờ vua phong cách Retro Pixel-Art tích hợp Stockfish AI.
 
-[![Discord](https://shields.io)](https://discord.gg)
-[![Play Web](https://shields.io)](https://netlify.app)
+**[💬 Tham gia Discord Cộng Đồng](https://discord.gg/aDSHJFTYAV)** • **[🎮 Chơi Ngay Verdant Gambit (Web)](https://netlify.app)**
 
 </div>
 
@@ -22,12 +21,15 @@
 
 ### 🛠️ Ngôn ngữ & Công nghệ sử dụng (Tech Stack)
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![Kotlin](https://shields.io)
-![Android](https://shields.io)
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev" />
+  </a>
+</p>
+
+* **Web & Game:** HTML5, CSS3, JavaScript, TypeScript
+* **Mobile:** Kotlin, Android
+* **Tools:** Git, GitHub
 
 ---
 
