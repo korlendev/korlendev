@@ -13,7 +13,7 @@
 ---
 
 ### 🚀 Về mình (About Me)
-* 🎮 Đam mê phát triển game độc lập (Solo Dev) và các ứng dụng sáng tạo theo phong cách **Vibe Coding**.
+* 🎮 Đam mê phát triển game độc lập (**Solo Dev**) và các ứng dụng sáng tạo theo phong cách **Vibe Coding**.
 * ♟️ Đang tập trung phát triển và mở rộng **Verdant Gambit** trên cả nền tảng Web (PC) và Android (APK).
 * 💬 Luôn lắng nghe góp ý từ cộng đồng để hoàn thiện sản phẩm mỗi ngày!
 
@@ -21,21 +21,12 @@
 
 ### 🛠️ Ngôn ngữ & Công nghệ sử dụng (Tech Stack)
 
-<p align="left">
-  <img src="https://githubusercontent.com" alt="C++" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="HTML5" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="CSS3" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="JavaScript" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="TypeScript" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="Kotlin" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="Android" width="40" height="40" />
-  <img src="https://githubusercontent.com" alt="Git" width="40" height="40" />
-</p>
-
-* **Core & Game Logic:** C++
-* **Web & Frontend:** HTML5, CSS3, JavaScript, TypeScript
-* **Mobile:** Kotlin, Android
-* **Tools:** Git, GitHub
+| Lĩnh vực | Ngôn ngữ & Công cụ |
+| :--- | :--- |
+| ⚙️ **Core & Game Logic** | `C++` |
+| 🌐 **Web & Frontend** | `HTML5` • `CSS3` • `JavaScript` • `TypeScript` |
+| 📱 **Mobile App** | `Kotlin` • `Android` |
+| 🔧 **Quản lý mã nguồn** | `Git` • `GitHub` |
 
 ---
 
