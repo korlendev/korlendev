@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**korlendev/korlendev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Xin chào, mình là KorlenDev!
 
-Here are some ideas to get you started:
+**Indie / Solo Developer | Vibe Coding & Game Creator**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+♟️ Tác giả của **[Verdant Gambit](https://netlify.app)** — Tựa game cờ vua phong cách Retro Pixel-Art tích hợp Stockfish AI.
+
+[![Discord](https://shields.io)](https://discord.gg)
+[![Play Web](https://shields.io)](https://netlify.app)
+
+</div>
+
+---
+
+### 🚀 Về mình (About Me)
+* 🎮 Đam mê phát triển game độc lập (Solo Dev) và các ứng dụng sáng tạo theo phong cách **Vibe Coding**.
+* ♟️ Đang tập trung phát triển và mở rộng **Verdant Gambit** trên cả nền tảng Web (PC) và Android (APK).
+* 💬 Luôn lắng nghe góp ý từ cộng đồng để hoàn thiện sản phẩm mỗi ngày!
+
+---
+
+### 🛠️ Ngôn ngữ & Công nghệ sử dụng (Tech Stack)
+
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
+![Kotlin](https://shields.io)
+![Android](https://shields.io)
+
+---
+
+### 📌 Dự án nổi bật
+* ♟️ **[Verdant Gambit](https://github.com)** — Game cờ vua Retro Pixel-Art hỗ trợ đấu với Stockfish AI, chơi 2 người và tùy biến giao diện bàn cờ.
+* 🤖 **[RoboCar](https://github.com)** — Ứng dụng điều khiển / mô phỏng phát triển bằng Kotlin.
+
+---
+
+### 🌐 Kết nối với mình
+* 💬 **Cộng đồng Discord (Góp ý & Báo lỗi):** https://discord.gg/aDSHJFTYAV
+* 🐙 **GitHub:** https://github.com/korlendev
